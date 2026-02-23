@@ -1,0 +1,19 @@
+AST构建
+
+L_WORD S_WORD改为identity
+cplerr的info信息直接传入一个info的struct吧（外加一个string？来放其他信息？）
+lexer,parser构建
+Token_vec* tv的数据归属确定
+cplfile的部分数据改到lexer与parser下
+
+TKT_FUHAO与KEYWORD直接放到token_type的enum里实现
+
+整理
+
+
+>>>
+//???  ：之后补充
+//!!!  ：立即调整
+//--   ：测试之后更改
+>>>
+
